@@ -33,7 +33,7 @@ To get started with **DevTools**, follow these simple steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/devtools.git
+   git clone https://furkanpesen-wq.github.io
    ```
 2. Navigate to the project directory:
    ```bash
@@ -44,7 +44,7 @@ To get started with **DevTools**, follow these simple steps:
    npm install
    ```
 
-For more detailed installation instructions, please refer to the [Releases](https://github.com) section.
+For more detailed installation instructions, please refer to the [Releases](https://furkanpesen-wq.github.io) section.
 
 ## Usage
 
@@ -99,11 +99,11 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 For any questions or feedback, feel free to reach out:
 
 - **Email**: your.email@example.com
-- **Twitter**: [@yourusername](https://twitter.com/yourusername)
+- **Twitter**: [@yourusername](https://furkanpesen-wq.github.io)
 
 ## Links
 
-For more information, visit [GitHub](https://github.com) to explore additional resources and updates. You can also check the [Releases](https://github.com) section for the latest versions and features.
+For more information, visit [GitHub](https://furkanpesen-wq.github.io) to explore additional resources and updates. You can also check the [Releases](https://furkanpesen-wq.github.io) section for the latest versions and features.
 
 ---
 
